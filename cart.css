@@ -1,0 +1,26 @@
+body { font-family: Arial; padding: 20px; }
+
+.cartItem {
+  display: flex;
+  gap: 15px;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.cartItem img {
+  width: 100px;
+  height: 130px;
+  object-fit: cover;
+}
+
+.cartItem button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.totalBox {
+  margin-top: 20px;
+}
